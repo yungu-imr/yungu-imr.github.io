@@ -1,0 +1,13 @@
+{% if paper.journal or category.section == 'Journal Papers' %}@article{% else %}@inproceedings{% endif %}{{ '{' }}{{ paper.id }}{{ group.year }},
+  title = {{ '{' }}{{ '{' }}{{ paper.title | escape }}}},
+  author = {{ '{' }}{{ paper.authors | replace: ', ', ' and ' | escape }}},
+{% if paper.journal or category.section == 'Journal Papers' %}  journal = {{ '{' }}{{ paper.journal | default: paper.venue | escape }}},
+{% else %}  booktitle = {{ '{' }}{{ paper.venue | escape }} ({{ paper.abbr }})},
+{% endif %}{% if paper.volume %}  volume = {{ '{' }}{{ paper.volume }}},
+{% endif %}{% if paper.number %}  number = {{ '{' }}{{ paper.number }}},
+{% endif %}{% if paper.pages %}  pages = {{ '{' }}{{ paper.pages }}},
+{% endif %}{% if paper.doi %}  doi = {{ '{' }}{{ paper.doi }}},
+{% endif %}{% if group.status %}  note = {{ '{' }}{{ group.status }}},
+  url = {{ '{' }}{{ paper.paper }}},
+{% endif %}  year = {{ '{' }}{{ group.year }}}
+}

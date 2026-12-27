@@ -1,0 +1,257 @@
+# Newest first. Figures are stored in images/publications/.
+- section: Journal Papers
+  years:
+  - year: 2026
+    papers:
+    - id: pnpnet
+      title: Towards Boundary Confusion for Volumetric Medical Image Segmentation
+      authors: Xin You, Ming Ding, Minghui Zhang, Hanxiao Zhang, Junyang Wu, Yi Yu, Jie Yang, Yun Gu
+      abbr: MedIA
+      venue: Medical Image Analysis
+      doi: 10.1016/j.media.2026.103961
+      volume: '110'
+      pages: '103961'
+      arxiv: '2312.08323'
+      code: https://github.com/EndoluminalSurgicalVision-IMR/PnPNet
+      figure: pnpnet.webp
+      alt: The pulling and pushing branches in PnPNet
+      source: https://arxiv.org/abs/2312.08323
+
+    - id: trim-then-aug
+      title: 'Trimming-then-Augmentation: Towards Robust Depth and Odometry Estimation for Endoscopic Images'
+      authors: Junyang Wu, Yun Gu, Guang-Zhong Yang
+      abbr: MedIA
+      venue: Medical Image Analysis
+      doi: 10.1016/j.media.2025.103736
+      volume: '107'
+      pages: '103736'
+      code: https://github.com/EndoluminalSurgicalVision-IMR/Trim-then-Aug
+      figure: trim-then-aug.webp
+      alt: Trimming and augmentation for depth and camera motion estimation
+      source: https://imr.sjtu.edu.cn/kx_kycg/4376.html
+
+  - year: 2025
+    papers:
+    - id: a-eval
+      title: 'A-Eval: A benchmark for cross-dataset and cross-modality evaluation of abdominal multi-organ segmentation'
+      authors: Ziyan Huang, Zhongying Deng, Jin Ye, Haoyu Wang, Yanzhou Su, Tianbin Li, Hui Sun, Junlong Cheng, Jianpin Chen, Junjun He, Yun Gu, Shaoting Zhang, Lixu Gu, Yu Qiao
+      abbr: MedIA
+      venue: Medical Image Analysis
+      doi: 10.1016/j.media.2025.103499
+      volume: '101'
+      pages: '103499'
+      arxiv: '2309.03906'
+      code: https://github.com/uni-medical/A-Eval
+      figure: a-eval.webp
+      alt: Evaluation across abdominal CT and MRI datasets
+      source: https://github.com/uni-medical/A-Eval
+
+    - id: pass
+      title: 'PASS: Test-Time Prompting to Adapt Styles and Semantic Shapes in Medical Image Segmentation'
+      authors: Chuyan Zhang, Hao Zheng, Xin You, Yefeng Zheng, Yun Gu
+      abbr: IEEE TMI
+      venue: IEEE Transactions on Medical Imaging
+      doi: 10.1109/TMI.2024.3521463
+      volume: '44'
+      number: '4'
+      pages: 1853--1865
+      arxiv: '2410.01573'
+      code: https://github.com/EndoluminalSurgicalVision-IMR/PASS
+      figure: pass.webp
+      alt: The PASS input decorator and shape prompt bank
+      source: https://github.com/EndoluminalSurgicalVision-IMR/PASS
+
+    - id: explicit-shape-priors
+      title: Learning with Explicit Shape Priors for Medical Image Segmentation
+      authors: Xin You, Junjun He, Jie Yang, Yun Gu
+      abbr: IEEE TMI
+      venue: IEEE Transactions on Medical Imaging
+      doi: 10.1109/TMI.2024.3469214
+      volume: '44'
+      number: '2'
+      pages: 927--940
+      arxiv: '2303.17967'
+      code: https://github.com/AlexYouXin/Explicit-Shape-Priors
+      figure: explicit-shape-priors.webp
+      alt: Brain and cardiac segmentation masks with explicit shape priors
+      source: https://arxiv.org/abs/2303.17967
+
+    - id: slord
+      title: 'SLoRD: Structural Low-Rank Descriptors for Shape Consistency in Vertebrae Segmentation'
+      authors: Xin You, Yixin Lou, Minghui Zhang, Jie Yang, Yun Gu
+      abbr: IEEE JBHI
+      venue: IEEE Journal of Biomedical and Health Informatics
+      doi: 10.1109/JBHI.2025.3574279
+      volume: '29'
+      number: '11'
+      pages: 8186--8198
+      arxiv: '2407.08555'
+      code: https://github.com/AlexYouXin/SLoRD-VerSe
+      figure: slord.webp
+      alt: Two-stage vertebra segmentation with low-rank shape descriptors
+      source: https://arxiv.org/abs/2407.08555
+
+  - year: 2024
+    papers:
+    - id: ac-norm
+      title: 'Affine Collaborative Normalization: A shortcut for adaptation in medical image analysis'
+      authors: Chuyan Zhang, Yuncheng Yang, Hao Zheng, Yawen Huang, Yefeng Zheng, Yun Gu
+      abbr: PR
+      venue: Pattern Recognition
+      doi: 10.1016/j.patcog.2024.110528
+      volume: '153'
+      pages: '110528'
+      arxiv: '2307.15282'
+      code: https://github.com/EndoluminalSurgicalVision-IMR/ACNorm
+      figure: ac-norm.webp
+      alt: Channel matching and calibration in AC-Norm
+      source: https://arxiv.org/abs/2307.15282
+
+    - id: deeptree
+      title: Accurate Airway Tree Segmentation in CT Scans via Anatomy-Aware Multi-Class Segmentation and Topology-Guided Iterative Learning
+      authors: Puyang Wang, Dazhou Guo, Dandan Zheng, Minghui Zhang, Haogang Yu, Xin Sun, Jia Ge, Yun Gu, Le Lu, Xianghua Ye, Dakai Jin
+      abbr: IEEE TMI
+      venue: IEEE Transactions on Medical Imaging
+      doi: 10.1109/TMI.2024.3419707
+      volume: '43'
+      number: '12'
+      pages: 4294--4306
+      arxiv: '2306.09116'
+      figure: deeptree.webp
+      alt: From a segmented airway tree to anatomical branch labels
+      source: https://arxiv.org/abs/2306.09116
+
+    - id: aiib23
+      title: 'Hunting imaging biomarkers in pulmonary fibrosis: Benchmarks of the AIIB23 challenge'
+      authors: Yang Nan, Xiaodan Xing, Shiyi Wang, Zeyu Tang, Federico N Felder, Sheng Zhang, Roberta Eufrasia Ledda, Xiaoliu Ding, Ruiqi Yu, Weiping Liu, Feng Shi, Tianyang Sun, Zehong Cao, Minghui Zhang, Yun Gu, Hanxiao Zhang, Jian Gao, Pingyu Wang, Wen Tang, Pengxin Yu, Han Kang, Junqiang Chen, Xing Lu, Boyu Zhang, Michail Mamalakis, Francesco Prinzi, Gianluca Carlini, Lisa Cuneo, Abhirup Banerjee, Zhaohu Xing, Lei Zhu, Zacharia Mesbah, Dhruv Jain, Tsiry Mayet, Hongyu Yuan, Qing Lyu, Abdul Qayyum, Moona Mazher, Athol Wells, Simon LF Walsh, Guang Yang
+      abbr: MedIA
+      venue: Medical Image Analysis
+      doi: 10.1016/j.media.2024.103253
+      volume: '97'
+      pages: '103253'
+      arxiv: '2312.13752'
+      code: https://github.com/ayanglab/AIIB
+      code_label: Challenge
+      figure: aiib23.webp
+      alt: AIIB23 data preparation, challenge tasks and prediction workflow
+      source: https://arxiv.org/abs/2312.13752
+
+    - id: connectivity
+      title: Towards Connectivity-Aware Pulmonary Airway Segmentation
+      authors: Minghui Zhang, Yun Gu
+      abbr: IEEE JBHI
+      venue: IEEE Journal of Biomedical and Health Informatics
+      doi: 10.1109/JBHI.2023.3324080
+      volume: '28'
+      number: '1'
+      pages: 321--332
+      code: https://github.com/EndoluminalSurgicalVision-IMR/Connectivity-Aware-Airway-Segmentaion
+      figure: connectivity.webp
+      alt: Airway connectivity results and the distance-transform network
+      source: https://puzzled-hui.github.io/publications/
+      credit: Minghui Zhang
+
+- section: Conference Papers
+  years:
+  - year: 2027
+    status: Accepted
+    papers:
+    - id: dualread
+      title: 'Separating Capability from Confidence: Grounded Dual-State Calibration for GRPO-Trained Medical Vision-Language Models'
+      authors: Yangyang Xie, Ke Hao, Jiaqi Liu, Yun Gu, Xinglin Zhang
+      abbr: AAAI
+      venue: AAAI Conference on Artificial Intelligence
+      paper: https://arxiv.org/abs/2609.06419
+      arxiv: '2609.06419'
+      code: https://github.com/EndoluminalSurgicalVision-IMR/DualRead
+      figure: dualread.webp
+      alt: DualRead confidence estimation from pre-answer and post-answer states
+      source: https://arxiv.org/abs/2609.06419
+
+  - year: 2026
+    papers:
+    - id: ecfr
+      title: 'ECFR: Entropy-Consistency Flow Rectification in Test-Time Adaptation for Medical Foundation Models'
+      authors: Shangkun Li, Yun Gu, Hanxiao Zhang
+      abbr: MICCAI
+      venue: International Conference on Medical Image Computing and Computer Assisted Intervention
+      doi: 10.1007/978-3-032-38072-2_18
+      pages: 173--183
+      paper: https://papers.miccai.org/miccai-2026/0325-Paper0402.html
+      pdf: https://papers.miccai.org/miccai-2026/paper/0402_paper.pdf
+      code: https://github.com/EndoluminalSurgicalVision-IMR/ECFR
+      figure: ecfr.webp
+      alt: ECFR teacher and student predictions routed by entropy and consistency
+      source: https://papers.miccai.org/miccai-2026/0325-Paper0402.html
+
+  - year: 2025
+    papers:
+    - id: sr-lora
+      title: 'Beyond Low-Rank Tuning: Model Prior-Guided Rank Allocation for Effective Transfer in Low-Data and Large-Gap Regimes'
+      authors: Chuyan Zhang, Kefan Wang, Yun Gu
+      abbr: ICCV
+      venue: IEEE/CVF International Conference on Computer Vision
+      doi: 10.1109/ICCV51701.2025.00319
+      pages: 1--10
+      arxiv: '2507.00327'
+      code: https://github.com/EndoluminalSurgicalVision-IMR/SR-LoRA
+      figure: sr-lora.webp
+      alt: Comparison of low-rank adaptation strategies including SR-LoRA
+      source: https://arxiv.org/abs/2507.00327
+
+    - id: airway-labeling
+      title: Reflecting Topology Consistency and Abnormality via Learnable Attentions for Airway Labeling
+      authors: Chenyu Li, Minghui Zhang, Chuyan Zhang, Yun Gu
+      abbr: IPCAI
+      venue: International Conference on Information Processing in Computer-Assisted Interventions
+      journal: International Journal of Computer Assisted Radiology and Surgery
+      doi: 10.1007/s11548-025-03368-3
+      volume: '20'
+      number: '7'
+      pages: 1315--1323
+      arxiv: '2410.23854'
+      code: https://github.com/EndoluminalSurgicalVision-IMR/Reflecting-Topology-Consistency-and-Abnormality-via-Learnable-Attentions
+      figure: airway-labeling.webp
+      alt: Topology and abnormal branch attention for airway labeling
+      source: https://arxiv.org/abs/2410.23854
+
+    - id: r2nav
+      title: 'R2Nav: Robust, Real-time Test Time Adaptation for Robot Assisted Endoluminal Navigation'
+      authors: Junyang Wu, Yimin Chu, Haixia Peng, Yun Gu, Guang-Zhong Yang
+      abbr: IROS
+      venue: IEEE/RSJ International Conference on Intelligent Robots and Systems
+      doi: 10.1109/IROS60139.2025.11246007
+      pages: 20891--20897
+      code: https://github.com/EndoluminalSurgicalVision-IMR/R2Nav
+      figure: r2nav.webp
+      alt: R2Nav registration, confidence estimation and model refinement (Figure 2)
+      source: https://doi.org/10.1109/IROS60139.2025.11246007
+
+    - id: sim2real
+      title: 'Sim2Real within 5 Minutes: Efficient Domain Transfer with Stylized Gaussian Splatting for Endoscopic Images'
+      authors: Junyang Wu, Yun Gu, Guang-Zhong Yang
+      abbr: ICRA
+      venue: IEEE International Conference on Robotics and Automation
+      doi: 10.1109/ICRA55743.2025.11127744
+      pages: 4077--4083
+      arxiv: '2403.10860'
+      code: https://github.com/EndoluminalSurgicalVision-IMR/Sim2Real5Mins
+      figure: sim2real.webp
+      alt: Gaussian splatting and style transfer for endoscopic images
+      source: https://arxiv.org/abs/2403.10860
+
+  - year: 2024
+    papers:
+    - id: dgci
+      title: Implicit Representation Embraces Challenging Attributes of Pulmonary Airway Tree Structures
+      authors: Minghui Zhang, Hanxiao Zhang, Xin You, Guang-Zhong Yang, Yun Gu
+      abbr: MICCAI
+      venue: International Conference on Medical Image Computing and Computer Assisted Intervention
+      doi: 10.1007/978-3-031-72378-0_51
+      pages: 546--556
+      paper: https://papers.miccai.org/miccai-2024/404-Paper0885.html
+      pdf: https://papers.miccai.org/miccai-2024/paper/0885_paper.pdf
+      code: https://github.com/EndoluminalSurgicalVision-IMR/DGCI
+      figure: dgci.webp
+      alt: Deep geometric correspondence between airway trees
+      source: https://papers.miccai.org/miccai-2024/404-Paper0885.html

@@ -1,0 +1,46 @@
+{% assign doi_url = 'https://doi.org/' | append: paper.doi %}
+{% assign paper_url = paper.paper | default: doi_url %}
+{% assign authors = paper.authors | escape | replace: 'Yun Gu', '<strong>Yun Gu</strong>' %}
+{% assign names = paper.authors | split: ', ' %}
+<li class="pub-entry" id="{{ paper.id }}">
+  <div class="pub-visual">
+    <abbr title="{{ paper.venue | escape }}">{{ paper.abbr }}</abbr>
+    {% if paper.figure %}
+      <a class="pub-preview" href="{{ '/images/publications/' | append: paper.figure | relative_url }}"
+         data-source="{{ paper.source | escape }}" data-credit="{{ paper.credit | escape }}"
+         aria-label="Enlarge preview for {{ paper.title | escape }}">
+        <img loading="lazy" decoding="async" src="{{ '/images/publications/' | append: paper.figure | relative_url }}" alt="{{ paper.alt | escape }}">
+      </a>
+    {% endif %}
+  </div>
+  <div class="pub-info">
+    <h4><a href="{{ paper_url | escape }}">{{ paper.title | escape }}</a></h4>
+    <div class="pub-authors">
+      {% if names.size > 10 %}
+        <details>
+          <summary><span class="pub-short">{{ names | slice: 0, 3 | join: ', ' | escape }}, …, <strong>Yun Gu</strong>{% unless names.last == 'Yun Gu' %}, …, {{ names.last | escape }}{% endunless %} <span class="pub-toggle">All {{ names.size }} authors</span></span><span class="pub-toggle pub-collapse">Show fewer authors</span></summary>
+          {{ authors }}
+        </details>
+      {% else %}
+        {{ authors }}
+      {% endif %}
+    </div>
+    <div class="pub-venue">
+      <em>{{ paper.venue | escape }}</em>{% if group.status %} ({{ paper.abbr }} {{ group.year }}){% else %}, {{ group.year }}{% endif %}
+    </div>
+    <div class="pub-links">
+      <button type="button" hidden aria-expanded="false" aria-controls="bib-{{ paper.id }}" aria-label="BibTeX for {{ paper.title | escape }}">Bib</button>
+      <a href="{{ paper_url | escape }}">Paper</a>
+      {% if paper.pdf %}
+        <a href="{{ paper.pdf }}">PDF</a>
+      {% elsif paper.arxiv %}
+        <a href="https://arxiv.org/pdf/{{ paper.arxiv }}">{% if group.status %}PDF{% else %}Preprint{% endif %}</a>
+      {% endif %}
+      {% if paper.code %}<a href="{{ paper.code | escape }}" aria-label="{{ paper.code_label | default: 'Code' }} for {{ paper.title | escape }}">{{ paper.code_label | default: 'Code' }}</a>{% endif %}
+    </div>
+    <div class="pub-citation" id="bib-{{ paper.id }}" hidden>
+      <button type="button">Copy BibTeX</button>
+      <pre><code>{% include publication-bibtex.html %}</code></pre>
+    </div>
+  </div>
+</li>
