@@ -12,7 +12,6 @@ excerpt: Journal and conference papers by Yun Gu, with paper links, code and Bib
       {% for category in site.data.publications %}
         <a href="#{{ category.section | slugify }}">{{ category.section }}</a>
       {% endfor %}
-      <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
     </nav>
   </header>
 
@@ -39,6 +38,10 @@ excerpt: Journal and conference papers by Yun Gu, with paper links, code and Bib
     <div id="pub-caption"></div>
     <a class="pub-source">Source</a>
   </dialog>
+
+  <footer class="pub-scholar">
+    <a href="{{ site.author.googlescholar | escape }}">View all publications on Google Scholar</a>
+  </footer>
 </div>
 
 <script defer src="{{ '/assets/js/publications.js' | relative_url }}"></script>

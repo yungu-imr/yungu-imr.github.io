@@ -23,6 +23,12 @@
   h1 { font-size: 1.9rem; font-weight: 500; }
   h1 span { color: var(--pub-muted); font-size: 0.62em; white-space: nowrap; }
   nav { font-size: 0.9rem; }
+  .pub-scholar {
+    border-top: 1px solid var(--pub-rule);
+    padding: 1.2rem 0 2rem;
+    text-align: center;
+    font-size: 0.95rem;
+  }
 
   .pub-section { margin: 2rem 0; }
   h2 { padding-bottom: 0.4em; border: 0; font-size: 1.35rem; }
