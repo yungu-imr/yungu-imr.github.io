@@ -1,0 +1,19 @@
+{% assign selected_ids = include.ids | split: ' ' %}
+<ul>
+  {% for paper_id in selected_ids %}
+    {% for category in site.data.publications %}
+      {% for group in category.years %}
+        {% assign paper = group.papers | where: 'id', paper_id | first %}
+        {% if paper %}
+          {% assign doi_url = 'https://doi.org/' | append: paper.doi %}
+          <li>
+            {{ paper.authors | escape | replace: 'Yun Gu', '<strong>Yun Gu</strong>' }},
+            <a href="{{ paper.paper | default: doi_url | escape }}">{{ paper.title | escape }}</a>,
+            <em>{{ paper.abbr }}</em> {{ group.year }}{% if group.status %} ({{ group.status | downcase }}){% endif %}
+            {% if paper.code %} · <a href="{{ paper.code | escape }}">Code</a>{% endif %}
+          </li>
+        {% endif %}
+      {% endfor %}
+    {% endfor %}
+  {% endfor %}
+</ul>
