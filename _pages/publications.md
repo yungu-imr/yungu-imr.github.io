@@ -1,5 +1,5 @@
 ---
-title: Publications
+title: Recent Publications
 permalink: /publications/
 layout: splash
 excerpt: Journal and conference papers by Yun Gu, with paper links, code and BibTeX.
@@ -7,8 +7,8 @@ excerpt: Journal and conference papers by Yun Gu, with paper links, code and Bib
 
 <div class="publications">
   <header class="pub-header">
-    <h1>Publications <span>2024–2026</span></h1>
-    <nav aria-label="Publications">
+    <h1>{{ page.title }}</h1>
+    <nav aria-label="Recent Publications">
       {% for category in site.data.publications %}
         <a href="#{{ category.section | slugify }}">{{ category.section }}</a>
       {% endfor %}
