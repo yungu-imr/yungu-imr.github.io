@@ -20,14 +20,12 @@ excerpt: Journal and conference papers by Yun Gu, with paper links, code and Bib
     <section class="pub-section" aria-labelledby="{{ section_id }}">
       <h2 id="{{ section_id }}">{{ category.section }}</h2>
       {% for group in category.years %}
-        <div class="pub-group">
-          <h3 id="{{ section_id }}-{{ group.status | default: group.year | append: '' | slugify }}">{{ group.status | default: group.year }}</h3>
-          <ol role="list">
-            {% for paper in group.papers %}
-              {% include publication.html %}
-            {% endfor %}
-          </ol>
-        </div>
+        <ol id="{{ section_id }}-{{ group.status | default: group.year | append: '' | slugify }}"
+            aria-label="{{ category.section }}, {{ group.status | default: group.year }}" role="list">
+          {% for paper in group.papers %}
+            {% include publication.html %}
+          {% endfor %}
+        </ol>
       {% endfor %}
     </section>
   {% endfor %}

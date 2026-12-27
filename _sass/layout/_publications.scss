@@ -7,8 +7,8 @@
   margin: 0 auto;
 
   [hidden] { display: none; }
-  h1, h2, h3, h4, ol { margin: 0; }
-  h2, h3, li { scroll-margin-top: $masthead-height + 15px; }
+  h1, h2, h3, ol { margin: 0; }
+  h2, ol, li { scroll-margin-top: $masthead-height + 15px; }
   a { text-underline-offset: 0.18em; }
   a:hover, button:hover, summary:hover { color: var(--pub-accent); }
   :focus-visible { outline: 2px solid var(--pub-accent); outline-offset: 3px; }
@@ -31,14 +31,11 @@
   }
 
   .pub-section { margin: 2rem 0; }
-  h2 { padding-bottom: 0.4em; border: 0; font-size: 1.35rem; }
-  h3 {
-    border-top: 1px solid var(--pub-rule);
-    text-align: right;
+  h2 {
     font-size: 1.35rem;
-    font-weight: 400;
-    color: var(--pub-muted);
-    padding: 0.38em 0 0.5em;
+    padding-bottom: 0.4em;
+    margin-bottom: 1em;
+    border-bottom: 1px solid var(--pub-rule);
   }
   ol { list-style: none; padding: 0; }
   .pub-entry {
@@ -78,7 +75,7 @@
       border-radius: inherit;
     }
   }
-  h4 {
+  h3 {
     font-size: 1rem;
     line-height: 1.35;
     text-wrap: pretty;
@@ -152,8 +149,8 @@
   @media (max-width: 520px) {
     .pub-entry { row-gap: 0.25rem; font-size: 0.94rem; }
     .pub-info { display: contents; }
-    .pub-info > :not(h4) { grid-column: 1 / -1; }
-    .pub-visual, h4 { align-self: center; }
+    .pub-info > :not(h3) { grid-column: 1 / -1; }
+    .pub-visual, h3 { align-self: center; }
     .pub-visual { margin-bottom: 0.3rem; }
     .pub-links { margin-top: 0.2rem; }
   }

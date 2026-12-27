@@ -14,7 +14,7 @@
     {% endif %}
   </div>
   <div class="pub-info">
-    <h4><a href="{{ paper_url | escape }}">{{ paper.title | escape }}</a></h4>
+    <h3><a href="{{ paper_url | escape }}">{{ paper.title | escape }}</a></h3>
     <div class="pub-authors">
       {% if names.size > 10 %}
         <details>
@@ -26,7 +26,7 @@
       {% endif %}
     </div>
     <div class="pub-venue">
-      <em>{{ paper.venue | escape }}</em>{% if group.status %} ({{ paper.abbr }} {{ group.year }}){% else %}, {{ group.year }}{% endif %}
+      <em>{{ paper.venue | escape }}</em>{% if group.status %} ({{ group.status | downcase }} at {{ paper.abbr }} {{ group.year }}){% else %}, {{ group.year }}{% endif %}
     </div>
     <div class="pub-links">
       <button type="button" hidden aria-expanded="false" aria-controls="bib-{{ paper.id }}" aria-label="BibTeX for {{ paper.title | escape }}">Bib</button>
