@@ -1,33 +1,29 @@
 <figure class="robustness-figure" aria-label="Three research directions in model robustness">
-  <a href="https://arxiv.org/pdf/2609.06419#page=6">
-    <strong>Model Confidence</strong>
-    <span class="robustness-panel">
-      <img src="{{ '/images/robustness/dualread.webp' | relative_url }}" width="960" height="776"
-           alt="DualRead reliability curve on SLAKE-test. The diagonal marks perfect agreement between confidence and accuracy.">
-    </span>
-    <b>Is confidence calibrated?</b>
-    <cite>DualRead · Fig. 3</cite>
+  <strong>Model Confidence</strong>
+  <a class="robustness-panel" href="{{ '/images/robustness/dualread.webp' | relative_url }}"
+     aria-label="View the full-size calibration plot">
+    <img src="{{ '/images/robustness/dualread.webp' | relative_url }}" width="960" height="776"
+         alt="Reliability curve comparing confidence with accuracy. The diagonal marks perfect calibration.">
   </a>
-  <a href="https://doi.org/10.1109/IROS60139.2025.11246007">
-    <strong>Test-Time Adaptation</strong>
-    <span class="robustness-panel robustness-frames">
-      <span>Input</span>
-      <span>Virtual<br>view</span>
-      <span>Before<br>TTA</span>
-      <span>After<br>TTA</span>
-      <img src="{{ '/images/robustness/r2nav.webp' | relative_url }}" width="950" height="1230"
-           alt="Three clinical endoscope frames, their virtual views, and R2Nav image translations before and after test-time refinement.">
-    </span>
-    <b>Can we adapt in real time?</b>
-    <cite>R2Nav · Fig. 4</cite>
+  <b>Is confidence calibrated?</b>
+
+  <strong>Test-Time Adaptation</strong>
+  <a class="robustness-panel robustness-frames" href="{{ '/images/robustness/r2nav.webp' | relative_url }}"
+     aria-label="View the full-size endoscopic image comparison">
+    <span>Input</span>
+    <span>Virtual<br>view</span>
+    <span>Before<br>TTA</span>
+    <span>After<br>TTA</span>
+    <img src="{{ '/images/robustness/r2nav.webp' | relative_url }}" width="950" height="1230"
+         alt="Three endoscopic frames, their virtual views, and image translations before and after test-time adaptation.">
   </a>
-  <a href="https://arxiv.org/pdf/2307.15282#page=8">
-    <strong>Transferability Estimation</strong>
-    <span class="robustness-panel">
-      <img src="{{ '/images/robustness/ac-norm.webp' | relative_url }}" width="876" height="802"
-           alt="AC-Corr scores versus lung nodule segmentation Dice scores after fine-tuning seven pretrained models.">
-    </span>
-    <b>Which model transfers best?</b>
-    <cite>AC-Norm · Fig. 6(c)</cite>
+  <b>Can we adapt in real time?</b>
+
+  <strong>Transferability Estimation</strong>
+  <a class="robustness-panel" href="{{ '/images/robustness/ac-norm.webp' | relative_url }}"
+     aria-label="View the full-size transferability plot">
+    <img src="{{ '/images/robustness/ac-norm.webp' | relative_url }}" width="876" height="802"
+         alt="Estimated transferability versus lung nodule segmentation Dice scores after fine-tuning seven pretrained models.">
   </a>
+  <b>Which model transfers best?</b>
 </figure>

@@ -2,7 +2,9 @@
   container-type: inline-size;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.5rem 1.75%;
+  grid-template-rows: repeat(3, auto);
+  grid-auto-flow: column;
+  gap: 0.5rem 1.75%;
   align-items: stretch;
   margin: 0 0 1.5rem;
   padding: 1.5%;
@@ -10,24 +12,16 @@
   font-family: Arial, sans-serif;
   text-align: center;
 
-  > a {
+  strong, b {
     display: grid;
-    grid-template-rows: auto 1fr auto auto;
-    gap: 0.45em;
-    color: #131313;
-    font-size: 1rem;
-    font-size: clamp(12px, 2.15cqi, 22px);
-    text-decoration: none;
+    place-items: center;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
     line-height: 1.2;
-    &:hover, &:focus-visible {
-      text-decoration: none;
-      cite { text-decoration: underline; }
-      img { box-shadow: none; }
-    }
-    &:focus-visible { outline: 2px solid #003399; outline-offset: 3px; }
   }
 
   strong {
+    font-size: clamp(12px, 2.15cqi, 22px);
     padding: 0.22em;
     background: #003399;
     color: white;
@@ -39,6 +33,10 @@
     align-items: center;
     aspect-ratio: 1;
     width: 100%;
+    color: #131313;
+    cursor: zoom-in;
+    &, &:hover { text-decoration: none; }
+    &:focus-visible { outline: 2px solid #003399; outline-offset: 2px; }
   }
   img {
     display: block;
@@ -49,28 +47,9 @@
   .robustness-frames {
     grid-template-columns: 23% 77%;
     grid-template-rows: repeat(4, 1fr);
-    font-size: 0.76em;
+    font-size: 1.64cqi;
     font-weight: bold;
     img { grid-column: 2; grid-row: 1 / -1; }
   }
-  b { color: #bc0909; font-size: 0.88em; }
-  cite { font-size: 0.74em; font-weight: bold; }
-
-  @container (max-width: 620px) {
-    > a {
-      grid-column: 1 / -1;
-      grid-template-columns: 55% 1fr;
-      grid-template-rows: auto 1fr 1fr;
-      gap: 0.3em 0.6em;
-      width: 100%;
-      max-width: 470px;
-      justify-self: center;
-      font-size: clamp(16px, 5cqi, 20px);
-    }
-    strong { grid-column: 1 / -1; }
-    .robustness-panel { grid-row: 2 / 4; }
-    .robustness-frames { font-size: clamp(10px, 3cqi, 14px); }
-    b { align-self: end; text-wrap: balance; }
-    cite { align-self: start; }
-  }
+  b { color: #bc0909; font-size: clamp(11px, 1.9cqi, 19px); }
 }
